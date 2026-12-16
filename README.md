@@ -13,12 +13,12 @@ Diretório verificado de **19 robôs automatizados 24h no Telegram** com **12 fe
 |---|---|---|---|---|
 | 01 | `@Criativosviraisbot` | 120+ Ganchos Virais de 3,5s & Matriz 1×5 p/ Anúncios | `R$ 5,90` (7 Dias VIP) | [Abrir no Telegram](https://t.me/Criativosviraisbot?start=gh_top19) |
 | 02 | `@Rendaextratiktokbot` | Canais Dark TikTok 1min+ Sem Aparecer (60+ Subnichos) | `R$ 5,90` (7 Dias VIP) | [Abrir no Telegram](https://t.me/Rendaextratiktokbot?start=gh_top19) |
-| 03 | `@Rendatiktokshopbot` | Sacolinha TikTok Shop Sem Estoque (22s + Amostras Grátis) | `R$ 5,90` (7 Dias VIP) | [Abrir no Telegram](https://t.me/Rendatiktokshopbot?start=gh_top19) |
+| 03 | `@Criativosviraisbot` | Sacolinha TikTok Shop Sem Estoque (22s + Amostras Grátis) | `R$ 5,90` (7 Dias VIP) | [Abrir no Telegram](https://t.me/Criativosviraisbot?start=gh_top19) |
 | 04 | `@videosviraisiabot` | 150 Prompts Google Veo 3.1 & Pixar 3D (Mesmo Personagem Fixo) | `R$ 5,90` (7 Dias VIP) | [Abrir no Telegram](https://t.me/videosviraisiabot?start=gh_top19) |
 | 05 | `@rendacomiabot` | 50 Micro-Serviços de IA em 20 Minutos pelo WhatsApp | `R$ 5,90` (7 Dias VIP) | [Abrir no Telegram](https://t.me/rendacomiabot?start=gh_top19) |
 | 06 | `@Rendaextrahotbot` | Influencers Digitais IA Ultra-Realistas (iPhone 26mm) 24h | `R$ 5,90` (7 Dias VIP) | [Abrir no Telegram](https://t.me/Rendaextrahotbot?start=gh_top19) |
 | 07 | `@ExxtraMoneyiabot` | Arbitragem Global Canais em Dólar & Euro (5× RPM no PIX) | `R$ 5,90` (7 Dias VIP) | [Abrir no Telegram](https://t.me/ExxtraMoneyiabot?start=gh_top19) |
-| 13 | `@VagasRemotasVipBRBot` | Radar Vagas Home Office Brasil & Dólar + Currículo ATS | `R$ 9,90` (7 Dias VIP) | [Abrir no Telegram](https://t.me/VagasRemotasVipBRBot?start=gh_top19) |
+| 13 | `@rendacomiabot` | Radar Vagas Home Office Brasil & Dólar + Currículo ATS | `R$ 9,90` (7 Dias VIP) | [Abrir no Telegram](https://t.me/rendacomiabot?start=gh_top19) |
 | 15 | `@RadarOfertasCuponsBot` | Sniper Bugs de Preço, Erros de Loja & Cupons Ocultos 24h | `R$ 5,90` (7 Dias VIP) | [Abrir no Telegram](https://t.me/RadarOfertasCuponsBot?start=gh_top19) |
 | 16 | `@DivulgaTurboBRBot` | Divulga Turbo 24h — Anuncie Canal, Grupo ou Oferta | Consulte opções (`R$ 9,90+`) | [Abrir no Telegram](https://t.me/DivulgaTurboBRBot?start=gh_top19) |
 | 18 | `@AnimaHistoriasTVBot` | AnimaHistórias IA 3D — Packs de Vídeos & Método de Criação *(cenas ilustrativas)* | Consulte packs e método no bot | [Abrir no Telegram](https://t.me/AnimaHistoriasTVBot?start=gh_top19) |
@@ -30,7 +30,7 @@ Diretório verificado de **19 robôs automatizados 24h no Telegram** com **12 fe
 
 - 🇺🇸 **US Faceless TikTok Shop OS (`@FacelessTikTokShopBot` — `$2.90` 7-Day VIP Trial)**: https://t.me/FacelessTikTokShopBot?start=gh_top19
 - 🇺🇸 **Google Veo 3.1 Character DNA Studio (`@AIPromptsIncomeBot` — `$2.90` 7-Day VIP Trial)**: https://t.me/AIPromptsIncomeBot?start=gh_top19
-- 🇺🇸 **Verified US/EU Remote Jobs & Async AI Gigs (`@RemoteJobsRadarVIPBot` — `$2.90` 7-Day Pass)**: https://t.me/RemoteJobsRadarVIPBot?start=gh_top19
+- 🇺🇸 **Verified US/EU Remote Jobs & Async AI Gigs (`@ExxtraMoneyiabot` — `$2.90` 7-Day Pass)**: https://t.me/ExxtraMoneyiabot?start=gh_top19
 - 🇺🇸 **Global Promo Blast 24/7 Telegram Promotion (`@PromoBlastAdsBot` — Explore `$2.90+` Options)**: https://t.me/PromoBlastAdsBot?start=gh_top19
 - 🇲🇽 **Canales Sin Rostro TikTok México (`@IngresosTikTokMXBot` — `$49 MXN` Prueba 7d)**: https://t.me/IngresosTikTokMXBot?start=gh_top19
 - 🇲🇽 **50 Micro-Servicios IA por WhatsApp MX (`@NegociosIAMexicoBot` — `$49 MXN` Prueba 7d)**: https://t.me/NegociosIAMexicoBot?start=gh_top19
